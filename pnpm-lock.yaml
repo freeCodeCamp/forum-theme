@@ -176,8 +176,8 @@ importers:
   .:
     devDependencies:
       '@discourse/lint-configs':
-        specifier: 3.10.0
-        version: 3.10.0(eslint@10.6.0(supports-color@10.2.2))(postcss@8.5.33)(prettier@3.8.1)(stylelint@17.5.0(supports-color@10.2.2)(typescript@5.9.3))(supports-color@10.2.2)
+        specifier: 3.13.0
+        version: 3.13.0(eslint@10.6.0(supports-color@10.2.2))(postcss@8.5.33)(prettier@3.8.1)(stylelint@17.5.0(supports-color@10.2.2)(typescript@5.9.3))(supports-color@10.2.2)
 
 packages:
 
@@ -452,8 +452,8 @@ packages:
     peerDependencies:
       postcss-selector-parser: ^7.1.1
 
-  '@discourse/lint-configs@3.10.0':
-    resolution: {integrity: sha512-kiaZL0MbfFbI4xwIcx6kCxG1umINEm8RA210cCBErKXfI6qTQJlvCgMaK58dkVbKJSEObIccCipi0gRZRaJpgA==}
+  '@discourse/lint-configs@3.13.0':
+    resolution: {integrity: sha512-gTUlCzgsWeQUfuy/h2U+TsXDDoCnL1bzkPVPtPhCTUrLMqo5ih6MAkweHmKXwnxf0W7unSnFji+y+owtSnmcgw==}
     peerDependencies:
       eslint: 10.6.0
       prettier: 3.8.1
@@ -1039,8 +1039,8 @@ packages:
       '@babel/eslint-parser':
         optional: true
 
-  eslint-plugin-ember@13.10.1:
-    resolution: {integrity: sha512-aXgVUYO6Eflhtmq/Znhog77aq2U2xpJPSKG39Mf/sxYbOxxdlVTe5ijJUaTU1WLFoMqf5nQ+4Ct56m0GRsGDFg==}
+  eslint-plugin-ember@13.11.11:
+    resolution: {integrity: sha512-Xu1EUslEJ8+pDleakecvq+zxQ56gzjQzQrSSYXeOleP72VcmCvoUhEv44mDFLJVIeJj1qpUghytwNs6yUnaDZg==}
     engines: {node: '>= 20.19'}
     peerDependencies:
       '@typescript-eslint/parser': '*'
@@ -2099,7 +2099,7 @@ snapshots:
     dependencies:
       postcss-selector-parser: 7.2.1
 
-  '@discourse/lint-configs@3.10.0(eslint@10.6.0(supports-color@10.2.2))(postcss@8.5.33)(prettier@3.8.1)(stylelint@17.5.0(supports-color@10.2.2)(typescript@5.9.3))(supports-color@10.2.2)':
+  '@discourse/lint-configs@3.13.0(eslint@10.6.0(supports-color@10.2.2))(postcss@8.5.33)(prettier@3.8.1)(stylelint@17.5.0(supports-color@10.2.2)(typescript@5.9.3))(supports-color@10.2.2)':
     dependencies:
       '@babel/core': 8.1.2
       '@babel/eslint-parser': 8.1.2(@babel/core@8.1.2)(eslint@10.6.0(supports-color@10.2.2))
@@ -2109,7 +2109,7 @@ snapshots:
       ember-eslint-parser: 0.16.1(@babel/eslint-parser@8.1.2(@babel/core@8.1.2)(eslint@10.6.0(supports-color@10.2.2)))(@typescript-eslint/parser@8.72.2(eslint@10.6.0(supports-color@10.2.2))(supports-color@10.2.2)(typescript@5.9.3))(typescript@5.9.3)
       eslint: 10.6.0(supports-color@10.2.2)
       eslint-plugin-decorator-position: 6.1.1(@babel/eslint-parser@8.1.2(@babel/core@8.1.2)(eslint@10.6.0(supports-color@10.2.2)))(eslint@10.6.0(supports-color@10.2.2))(supports-color@10.2.2)
-      eslint-plugin-ember: 13.10.1(@babel/eslint-parser@8.1.2(@babel/core@8.1.2)(eslint@10.6.0(supports-color@10.2.2)))(@typescript-eslint/parser@8.72.2(eslint@10.6.0(supports-color@10.2.2))(supports-color@10.2.2)(typescript@5.9.3))(eslint@10.6.0(supports-color@10.2.2))(typescript@5.9.3)
+      eslint-plugin-ember: 13.11.11(@babel/eslint-parser@8.1.2(@babel/core@8.1.2)(eslint@10.6.0(supports-color@10.2.2)))(@typescript-eslint/parser@8.72.2(eslint@10.6.0(supports-color@10.2.2))(supports-color@10.2.2)(typescript@5.9.3))(eslint@10.6.0(supports-color@10.2.2))(typescript@5.9.3)
       eslint-plugin-qunit: 8.2.6(eslint@10.6.0(supports-color@10.2.2))
       eslint-plugin-simple-import-sort: 13.0.0(eslint@10.6.0(supports-color@10.2.2))
       eslint-plugin-tsdoc: 0.5.4(eslint@10.6.0(supports-color@10.2.2))(supports-color@10.2.2)(typescript@5.9.3)
@@ -2676,7 +2676,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  eslint-plugin-ember@13.10.1(@babel/eslint-parser@8.1.2(@babel/core@8.1.2)(eslint@10.6.0(supports-color@10.2.2)))(@typescript-eslint/parser@8.72.2(eslint@10.6.0(supports-color@10.2.2))(supports-color@10.2.2)(typescript@5.9.3))(eslint@10.6.0(supports-color@10.2.2))(typescript@5.9.3):
+  eslint-plugin-ember@13.11.11(@babel/eslint-parser@8.1.2(@babel/core@8.1.2)(eslint@10.6.0(supports-color@10.2.2)))(@typescript-eslint/parser@8.72.2(eslint@10.6.0(supports-color@10.2.2))(supports-color@10.2.2)(typescript@5.9.3))(eslint@10.6.0(supports-color@10.2.2))(typescript@5.9.3):
     dependencies:
       '@ember-data/rfc395-data': 0.0.4
       aria-query: 5.3.2
